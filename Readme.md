@@ -2,8 +2,7 @@
 
 **A Full-Stack Hybrid Application for real-time chemical equipment monitoring, AI-driven risk analysis, and cross-platform visualization.**
 
-![Project Banner](https://via.placeholder.com/1000x400?text=ChemViz+AI+Dashboard+Preview) 
-*(Replace this link with a screenshot of your dashboard later)*
+
 
 ## 🚀 Project Overview
 ChemViz AI is designed to bridge the gap between raw sensor data and actionable engineering insights. Unlike standard visualization tools, it uses a **Smart Logic Engine** to detect physics violations, calculate equipment health scores, and predict failure risks before they happen.
