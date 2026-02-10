@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+db.sqlite3
+*.log
+
+# Node / React
+node_modules/
+build/
+.env
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Desktop App Cache
+offline_cache.json
+last_session_cache.json

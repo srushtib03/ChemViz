@@ -1,0 +1,6 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Reactor A,Reactor,100,5.5,120
+Pump B,Pump,50,10.2,45
+Heat Exchanger C,Exchanger,200,3.0,80
+Reactor D,Reactor,110,6.0,125
+Pump E,Pump,55,9.8,42
